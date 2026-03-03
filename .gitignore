@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+env/
+*.xlsx
+*.csv
+
+# Node / React
+node_modules/
+dist/
+build/
+.env
+.eslintcache
+
+# IDEs e Sistema
+.vscode/
+.idea/
+.DS_Store
